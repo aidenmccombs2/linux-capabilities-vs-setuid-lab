@@ -57,7 +57,7 @@ This lab compared two different ways of granting privileged access in Linux: tra
 
 ## Screenshots
 
-### hping3 Working with Limited Capability
+### hping3 Privilege Comparison
 ![hping3 Capability Test](screenshots/hping3-capability-test.png)
 
 ### File Access Test with Linux Capability
